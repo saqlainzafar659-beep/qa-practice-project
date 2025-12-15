@@ -1,0 +1,9 @@
+TEST CASE: Login Functionality
+
+Step 1: Open login page
+Step 2: Enter valid email
+Step 3: Enter valid password
+Step 4: Click Login button
+
+Expected Result:
+User should login successfully
